@@ -7,3 +7,4 @@
 - [§4. · “Vehicle” as including all means of land transportation](section-004.md)
 - [§5. · “Company” or “association” as including successors and assigns](section-005.md)
 - [§6. · Limitation of term “products of American fisheries”](section-006.md)
+- [§7. · Definition of “marriage” and “spouse”](section-007.md)

@@ -13,3 +13,5 @@ Sec.
 5. “Company” or “association” as including successors and assigns.
 
 6. Limitation of term “products of American fisheries.”
+
+7. Definition of “marriage” and “spouse”.

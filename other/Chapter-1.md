@@ -15,3 +15,5 @@ Sec.
 6. Limitation of term “products of American fisheries.”
 
 7. Definition of “marriage” and “spouse”.
+
+8. “Person”, “human being”, “child”, and “individual” as including born-alive infant.

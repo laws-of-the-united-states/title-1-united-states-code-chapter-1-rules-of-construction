@@ -8,3 +8,4 @@
 - [§5. · “Company” or “association” as including successors and assigns](section-005.md)
 - [§6. · Limitation of term “products of American fisheries”](section-006.md)
 - [§7. · Definition of “marriage” and “spouse”](section-007.md)
+- [§8. · “Person”, “human being”, “child”, and “individual” as including born-alive infant](section-008.md)
